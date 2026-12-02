@@ -1,0 +1,353 @@
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf6f7;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 245px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background: white;
+    padding: 25px 18px;
+    border-right: 1px solid #eee;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #b84f73;
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 45px;
+}
+
+.brand i {
+    font-size: 32px;
+}
+
+.menu-heading {
+    color: #aaa;
+    font-size: 11px;
+    font-weight: bold;
+    margin: 20px 10px 12px;
+    letter-spacing: 1px;
+}
+
+.nav-item {
+    display: block;
+    color: #665b60;
+    padding: 13px;
+    margin-bottom: 6px;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+.nav-item i {
+    margin-right: 12px;
+}
+
+.nav-item:hover {
+    background: #f8e9ee;
+    color: #b84f73;
+}
+
+.logout {
+    color: #dc3545;
+}
+
+/* MAIN CONTENT */
+
+.app-container {
+    min-height: 100vh;
+}
+
+.main-content {
+    margin-left: 245px;
+}
+
+/* TOPBAR */
+
+.topbar {
+    height: 85px;
+    background: white;
+    border-bottom: 1px solid #eee;
+    padding: 20px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.topbar h4 {
+    margin: 0;
+}
+
+.topbar small {
+    color: #888;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.user-info i {
+    font-size: 30px;
+    color: #b84f73;
+}
+
+/* CONTENT */
+
+.content {
+    padding: 35px;
+}
+
+.welcome-box {
+    background: #f8e9ee;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.welcome-box h2 {
+    color: #963b5d;
+    font-size: 27px;
+}
+
+.welcome-box p {
+    color: #777;
+}
+
+/* DASHBOARD CARDS */
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 13px;
+    border: 1px solid #eee;
+    height: 100%;
+}
+
+.stat-card i {
+    font-size: 28px;
+    color: #b84f73;
+}
+
+.stat-card h6 {
+    margin-top: 15px;
+    color: #777;
+}
+
+.stat-card h2 {
+    color: #963b5d;
+    margin-top: 10px;
+}
+
+.section-title {
+    color: #333;
+    font-weight: bold;
+}
+
+/* QUICK ACTIONS */
+
+.quick-card {
+    display: block;
+    background: white;
+    border: 1px solid #eee;
+    padding: 25px;
+    border-radius: 12px;
+    color: #333;
+    height: 100%;
+    transition: 0.2s;
+}
+
+.quick-card:hover {
+    transform: translateY(-3px);
+    color: #b84f73;
+    border-color: #e6b9c8;
+}
+
+.quick-card i {
+    font-size: 30px;
+    color: #b84f73;
+}
+
+.quick-card h5 {
+    margin-top: 15px;
+}
+
+.quick-card p {
+    color: #888;
+    margin-bottom: 0;
+}
+
+/* TABLES */
+
+.table-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+}
+
+.table thead th {
+    background: #f8e9ee;
+    color: #963b5d;
+    font-size: 13px;
+}
+
+.table td {
+    vertical-align: middle;
+    padding: 15px 10px;
+}
+
+/* FORMS */
+
+.form-card {
+    background: white;
+    padding: 30px;
+    border-radius: 13px;
+    border: 1px solid #eee;
+    max-width: 850px;
+}
+
+.form-card label {
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.form-control,
+.form-select {
+    padding: 11px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #b84f73;
+    box-shadow: 0 0 0 0.2rem #b84f7320;
+}
+
+/* BUTTONS */
+
+.btn-flora {
+    background: #b84f73;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 8px;
+}
+
+.btn-flora:hover {
+    background: #963b5d;
+    color: white;
+}
+
+/* AUTHENTICATION */
+
+.auth-body {
+    background: #f8e9ee;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.auth-card {
+    background: white;
+    padding: 40px;
+    width: 100%;
+    max-width: 450px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px #00000010;
+}
+
+.flora-logo {
+    color: #b84f73;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.auth-card label {
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.auth-card .form-control {
+    margin-bottom: 15px;
+}
+
+/* PROFILE */
+
+.profile-icon {
+    font-size: 70px;
+    color: #b84f73;
+}
+
+/* FOOTER */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #999;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+
+    .sidebar {
+        width: 190px;
+    }
+
+    .main-content {
+        margin-left: 190px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+}
+
+@media(max-width: 650px) {
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+    .topbar {
+        padding: 15px;
+    }
+}
